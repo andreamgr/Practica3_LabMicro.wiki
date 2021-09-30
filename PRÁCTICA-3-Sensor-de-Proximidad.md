@@ -8,10 +8,9 @@ Hacer  uso  de  puertos,  interrupciones  y  timers  para  el  desarrollo  de  a
 * PIC18F4550
 ![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/PIC18.jpg)
 * Sensor de proximidad ultras ́onico HC-SR04
-https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/sensor.jpg
+![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/sensor.jpg)
 * LCD 16x4
-https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/lcd.jpg
-![](IMAGENES)
+![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/lcd.jpg)
 # DESARROLLO
 1. Se buscaron y actualizaron las librerías de la pantalla LCD
 2. Se realizó el código utilizando Timer 0, con su interrupción, pues esta daba un resultado más exacto:
