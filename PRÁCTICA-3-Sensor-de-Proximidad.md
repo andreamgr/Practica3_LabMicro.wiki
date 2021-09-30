@@ -17,7 +17,7 @@ Hacer  uso  de  puertos,  interrupciones  y  timers  para  el  desarrollo  de  a
 ![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/timer0.jpg)
 Si el sensor ultrasónico manda un puslo Echo, cada 29.2 uS, mediante la interrupción, la distancia se incrementará 0.5 cm, y al salir de este pulso, la 
 interrupción se limpia; tanto en el tiempo, como en la precarga (TMR0) y distancia.
-![/medicion.jpg](IMAGENES)
+![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/main.jpg)
 2. Se configuró el Timer 0, con la siguiente configuración:
 ![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/tm30.jpg)
 3.Finalmente se implementó la simulación en proteus para después pasar al modelo físico. 
