@@ -3,6 +3,10 @@ Se implementara un sistema basado en microcontrolador y desarrollado con el comp
 # OBJETIVO
 Hacer  uso  de  puertos,  interrupciones  y  timers  para  el  desarrollo  de  aplicaciones  de  mayor  complejidad donde los tiempos de respuesta son cruciales.
 # MATERIALES
+* Protoboard
+* PIC18F4550
+* Sensor de proximidad ultras ́onico HC-SR04
+* LCD 16x4
 ![](IMAGENES)
 # DESARROLLO
 1. Se buscaron y actualizaron las librerías de la pantalla LCD
