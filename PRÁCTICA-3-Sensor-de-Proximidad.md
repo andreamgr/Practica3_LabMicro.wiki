@@ -4,9 +4,13 @@ Se implementara un sistema basado en microcontrolador y desarrollado con el comp
 Hacer  uso  de  puertos,  interrupciones  y  timers  para  el  desarrollo  de  aplicaciones  de  mayor  complejidad donde los tiempos de respuesta son cruciales.
 # MATERIALES
 * Protoboard
+![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/protoboard.jpg)
 * PIC18F4550
+![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/PIC18.jpg)
 * Sensor de proximidad ultras ́onico HC-SR04
+https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/sensor.jpg
 * LCD 16x4
+https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/lcd.jpg
 ![](IMAGENES)
 # DESARROLLO
 1. Se buscaron y actualizaron las librerías de la pantalla LCD
