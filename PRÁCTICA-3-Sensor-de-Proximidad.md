@@ -24,7 +24,9 @@ interrupción se limpia; tanto en el tiempo, como en la precarga (TMR0) y distan
 ![](https://github.com/andreamgr/Practica3_LabMicro/blob/Alan/Saved%20Pictures/proteus.jpg)
 # PREGUNTAS Y RESULTADOS
 1.  ¿Cómo implementaste la detección del pulso generado por el sensor y como lo mediste?
+El sensor ultrasónico manda un pulso Echo cada 29.2 uS, mediante la interrupción, la distancia se incrementará 0.5 cm, y al salir de este pulso, la interrupción se limpia, y así varias veces.
 2.  Menciona algún otro problema presentado y la forma de solucionarlo.
+Las librerías para el LCD fueron un reto ya que no las estábamos implementado correctamente, también tuvimos unos problemas con la demostración de la distancia en el LCD debido a los delays que estábamos usando, al final logramos resolver los problemas a base de prueba y error. 
 # VIDEO DEL PROTOTIPO
 En el siguiente video se muestra la demostración de forma física: 
 **https://youtu.be/WVfyYP5_ARQ**
